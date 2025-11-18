@@ -1,0 +1,32 @@
+### Lihat semua mobil
+GET http://localhost:3000/mobil
+
+
+### Tambah mobil
+POST http://localhost:3000/mobil
+Content-Type: application/json
+
+{
+  "nama": "Toyota Avanza",
+  "tahun_keluaran": "2020",
+  "warna": "Putih"
+}
+
+
+### Lihat mobil berdasarkan ID
+GET http://localhost:3000/mobil/1
+
+
+### Update data mobil
+PUT http://localhost:3000/mobil/1
+Content-Type: application/json
+
+{
+  "nama": "Toyota Avanza 2021",
+  "tahun_keluaran": "2021",
+  "warna": "Hitam"
+}
+
+
+### Hapus mobil
+DELETE http://localhost:3000/mobil/1
